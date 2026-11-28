@@ -116,7 +116,7 @@ After signing in once, run `npm run db:studio`, open the `user` table and change
 
 4. **Deploy.** The `vercel-build` script generates the Prisma client, applies migrations to Neon, and builds the app.
 5. **Update Google OAuth.** In your OAuth client, add `https://<your-app>.vercel.app` as an origin and `https://<your-app>.vercel.app/api/auth/callback/google` as a redirect URI.
-6. *(Optional)* Seed demo content into Neon by running `npm run db:seed` locally with `DATABASE_URL` pointing at Neon.
+6. *(Optional)* To add the demo users and posts, set `SEED_DEMO_DATA=true` in Vercel and redeploy. Remove the variable afterwards so later deploys don't reset the demo posts.
 
 ## Scripts
 
